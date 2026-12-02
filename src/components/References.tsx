@@ -66,6 +66,14 @@ const CASES: Case[] = [
     delay: '8 jours',
   },
   {
+    category: 'Habitat',
+    sector: 'Agence immobilière',
+    focus: 'Vente, location & gestion locative',
+    scope: ['Site vitrine', 'Estimation en ligne', 'Barème d’honoraires'],
+    image: '/photos/agence-immobiliere-web.jpg',
+    delay: '5 jours',
+  },
+  {
     name: 'H&F Gonder — Avocats Associés',
     url: 'https://www.gonder-associes.fr',
     category: 'Avocats',
