@@ -84,6 +84,16 @@ const CASES: Case[] = [
     delay: '2 jours',
   },
   {
+    name: 'Maître Abdoul Kader Bitie',
+    url: 'https://akbitie-avocat.com',
+    category: 'Avocats',
+    sector: 'Cabinet d’avocats',
+    focus: 'Droit des affaires, fiscalité & droit minier',
+    scope: ['Site vitrine', 'Back-office de gestion des contenus', 'Ressources juridiques'],
+    image: '/photos/ref-bitie.jpg',
+    delay: '2 jours',
+  },
+  {
     category: 'Avocats',
     sector: 'Cabinet d’avocats',
     focus: 'Droit pénal',
@@ -130,14 +140,6 @@ const CASES: Case[] = [
     scope: ['Site vitrine', 'Grille d’honoraires', 'Ressources juridiques'],
     delay: '3 jours',
     image: '/photos/avocat-etrangers-web.jpg',
-  },
-  {
-    category: 'Avocats',
-    sector: 'Cabinet d’avocats',
-    focus: 'Droit des affaires & de la construction',
-    scope: ['Site vitrine', 'Grille d’honoraires', 'Ressources juridiques'],
-    delay: '2 jours',
-    image: '/photos/avocat-construction-web.jpg',
   },
 ]
 
