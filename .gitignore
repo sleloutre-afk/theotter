@@ -6,3 +6,9 @@ out
 *.tsbuildinfo
 .DS_Store
 ._*
+
+# Originaux HD des illustrations d’articles (le site utilise les versions .jpg)
+public/images/abonnement.png
+public/images/avocat.png
+public/images/demarche-ordre.png
+public/images/prix-site.png
