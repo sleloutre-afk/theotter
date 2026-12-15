@@ -50,7 +50,7 @@ Et surtout, **le nom de domaine doit être enregistré à votre nom**, ou à cel
 
 <div class="article-split">
 <blockquote class="article-split__quote">« On n'achète jamais un nom de domaine : on le loue, et c'est au cabinet de veiller à ce que la location ne s'interrompe pas. »</blockquote>
-<img class="article-split__img" src="/images/nom-de-domaine-cabinet-avocat.jpg" alt="Illustration : le nom de domaine d'un cabinet d'avocat">
+<img class="article-split__img" src="/images/nom-de-domaine-cabinet-avocat.jpg" alt="Loutre en robe d'avocat tenant une enseigne clinquante au nom de domaine générique, sous le regard réprobateur d'un hibou brandissant un panneau d'interdiction, tandis qu'une plaque sobre à son nom attend sur un rocher">
 </div>
 
 ## Combien coûte un nom de domaine ?
