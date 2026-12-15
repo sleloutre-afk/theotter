@@ -49,7 +49,7 @@ Trois réflexes suffisent à écarter ce risque :
 Et surtout, **le nom de domaine doit être enregistré à votre nom**, ou à celui de votre structure d'exercice, jamais à celui de votre agence ou de votre webmaster. C'est le titulaire inscrit qui décide de son sort. Ce point est détaillé dans [Qui possède vraiment votre site internet ?](/ressources/qui-possede-mon-site-internet). Pour une extension en `.fr`, le titulaire doit en outre résider, ou avoir son siège ou un établissement, dans l'Union européenne ou dans l'un des pays voisins admis par l'Afnic, l'organisme qui gère le `.fr` ([Afnic, charte de nommage](https://www.afnic.fr/wp-media/uploads/2026/07/afnic-charte-de-nommage-06-07-2026.pdf)).
 
 <div class="article-split">
-<blockquote class="article-split__quote">« On n'achète jamais un nom de domaine : on le loue, et c'est au cabinet de veiller à ce que la location ne s'interrompe pas. »</blockquote>
+<blockquote class="article-split__quote">« Ce qui est interdit : les noms de domaine qui évoquent de façon générique le titre d'avocat, un domaine du droit ou une activité relevant de celles de l'avocat. »</blockquote>
 <img class="article-split__img" src="/images/nom-de-domaine-cabinet-avocat.jpg" alt="Loutre en robe d'avocat tenant une enseigne clinquante au nom de domaine générique, sous le regard réprobateur d'un hibou brandissant un panneau d'interdiction, tandis qu'une plaque sobre à son nom attend sur un rocher">
 </div>
 

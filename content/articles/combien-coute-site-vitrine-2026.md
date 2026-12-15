@@ -15,7 +15,7 @@ Un site vitrine peut coûter quelques centaines d'euros comme plusieurs dizaines
 - **Le design.** Un gabarit adapté coûte peu. Un design sur mesure demande du temps de conception et des allers-retours, donc davantage de budget.
 - **Le développement et les intégrations.** Prise de rendez-vous, formulaire avancé, mise en relation avec un outil de gestion client, espace réservé.
 - **Le référencement.** Balises, vitesse de chargement, structure des pages, contenus pensés pour être trouvés. Google rappelle dans son guide de démarrage que le contenu utile et original influence la présence d'un site dans les résultats plus que n'importe quelle autre recommandation ([Google Search Central](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)).
-- **La maintenance et les abonnements.** Nom de domaine, hébergement, outils. Ce poste revient chaque année.
+- **La maintenance et les abonnements.** Nom de domaine, hébergement, outils. Ce poste revient chaque année : un nom de domaine, par exemple, ne s'achète jamais, il se loue et se renouvelle. Nous détaillons son coût réel dans [Quel nom de domaine choisir pour un cabinet d'avocat ?](/ressources/nom-de-domaine-cabinet-avocat).
 
 ## Les coûts récurrents, souvent oubliés
 
