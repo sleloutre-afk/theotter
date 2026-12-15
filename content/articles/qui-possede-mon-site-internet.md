@@ -20,7 +20,7 @@ Trois questions permettent de savoir ce que l'on possède réellement : qui dé
 
 ## Les points à vérifier avant de signer
 
-- **Le nom de domaine** : est-il enregistré à votre nom, et pouvez-vous le transférer si vous changez de prestataire ?
+- **Le nom de domaine** : est-il enregistré à votre nom, et pouvez-vous le transférer si vous changez de prestataire ? Rappelons qu'un nom de domaine ne s'achète jamais : il se loue et se renouvelle. Nous détaillons ce point, ainsi que les règles propres aux avocats, dans [Quel nom de domaine choisir pour un cabinet d'avocat ?](/ressources/nom-de-domaine-cabinet-avocat)
 - **Le code source** : vous est-il remis, dans quel format, et avec quelle documentation minimale pour le reprendre ?
 - **Les contenus et les visuels** : les droits d'utilisation sont-ils cédés par écrit, y compris pour les images produites avec des outils d'IA, dans le respect des conditions de ces outils ?
 - **L'hébergement** : où le site sera-t-il hébergé, et sur un compte à qui ?
