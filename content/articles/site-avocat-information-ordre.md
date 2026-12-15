@@ -35,6 +35,8 @@ Le nom de domaine doit comporter le nom de l'avocat ou la dénomination du cabin
 
 Un exemple fictif pour illustrer : pour une avocate nommée Dupont, `dupont-avocat.fr` ou `avocat-dupont.fr` sont conformes. Un domaine comme `avocat-divorce-bordeaux.fr`, construit autour d'une spécialité plutôt que d'une identité, ne le serait pas.
 
+Pour choisir un nom conforme et éviter les autres pièges (extension, prix, renouvellement, sécurité, hébergement), lisez notre guide [Quel nom de domaine choisir pour un cabinet d'avocat ?](/ressources/nom-de-domaine-cabinet-avocat).
+
 ## Ce que l'Ordre vérifie sur le contenu
 
 Au-delà du nom de domaine, le site doit respecter les principes essentiels de la profession : dignité, honneur, confraternité, secret professionnel, indépendance. Il doit comporter les mentions obligatoires, dont le barreau d'appartenance, et exclure :
